@@ -14,6 +14,12 @@ Set up the JEC JUTA module with:
 $ npm install jec-juta --save-dev
 ```
 
+In order to use JUTA in a non JEC project, such as an Angular app, you may have to install Node.js typings dependencies, as shown bellow:
+
+```bash
+$ npm install @types/node --save-dev
+```
+
 ## JUTA Implementation
 
 JEC JUTA provides an abstraction layer for writing unit test based upon the [TypeScript language](https://www.typescriptlang.org/). You can design all of your unit  tests by using the JUTA API; but you need to install a JUTA implementation to run them in your development environment.
