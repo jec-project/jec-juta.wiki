@@ -1,0 +1,21 @@
+## Requirements
+
+JEC JUTA needs the following system parameters in order to work correctly:
+
+* Node 6+
+* npm 3+
+* TypeScript 2+
+
+## Installation
+
+Set up the JEC JUTA module with:
+
+```bash
+$ npm install jec-juta --save-dev
+```
+
+## JUTA Implementation
+
+JEC JUTA provides an abstraction layer for writing unit test based upon the [TypeScript language](https://www.typescriptlang.org/). So, you need to install a JUTA implementation to run your tests.
+
+The default JEC JUTA Implementation is the Tiger framework. For more information about the Tiger framework, please visit the [jec-tiger](https://github.com/pechemann/jec-tiger) project page.
