@@ -14,7 +14,7 @@ Set up the JEC JUTA module with:
 $ npm install jec-juta --save-dev
 ```
 
-In order to use JUTA in a non JEC project, such as an Angular app, you may have to install Node.js typings dependencies, as shown bellow:
+In order to use JUTA in a non JEC project, such as an Angular app, you may have to install [type definitions for Node.js](https://www.npmjs.com/package/@types/node), as shown bellow:
 
 ```bash
 $ npm install @types/node --save-dev
