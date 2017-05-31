@@ -45,7 +45,7 @@ export class Calculator {
 
 Now compile this class; the TypeScript compiler creates a file `Calculator.js`.
 
-##Create a test
+## Create a test
 
 Create a new `test` folder with a `CalculatorTest.ts` file and copy the following code to this file:
 
