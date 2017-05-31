@@ -55,8 +55,8 @@ import { expect } from "chai";
 import { Calculator } from "../src/Calculator";
 
 @TestSuite({
-    description: "Test all methods of the Calculator.ts class"
-  })
+  description: "Test all methods of the Calculator.ts class"
+})
 export class CalculatorTest {
   @Test({
     description: "should evaluate the specified expression and return the sum"
