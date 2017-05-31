@@ -1,0 +1,80 @@
+This small example shows you how to write a unit test. You need to have a functional [TypeScript](https://www.typescriptlang.org/) environment installed:
+
+* [Node.js](https://nodejs.org/)
+* [TypeScript](https://www.typescriptlang.org/)
+* [Visual Studio Code](https://code.visualstudio.com/)
+
+We assume that you are familiar with Node.js, npm and TypeScript.
+
+## Preparation
+
+Create a new folder `juta-example` and run the npm `init` command:
+
+```bash
+$ npm init
+```
+
+Install the JUTA dependencies and a JUTA implemetation, such as [Tiger](https://github.com/pechemann/jec-tiger)
+
+```bash
+$ npm install jec-juta --save-dev
+$ npm install jec-tiger --save-dev
+```
+
+In this example, we will use [Chai.js](http://chaijs.com/) as assertion library for our tests:
+
+```bash
+$ npm install chai --save-dev
+$ npm install @types/chai --save-dev
+```
+
+## Create the class under test
+
+Create a new `src` folder with a `Calculator.ts` file and copy the following code to this file:
+
+```javascript
+export class Calculator {
+  public evaluate(expression:string):number {
+    let sum:number = 0;
+    let tokens:string[] = expression.split("+");
+    tokens.forEach((summand:string)=> { sum += parseFloat(summand); });
+    return sum;
+  }
+}
+```
+
+Now compile this class; the TypeScript compiler creates a file `Calculator.js`.
+
+##Create a test
+
+Create a new `test` folder with a `CalculatorTest.ts` file and copy the following code to this file:
+
+```javascript
+import { TestSuite, Test } from "jec-juta";
+import { expect } from "chai";
+import { Calculator } from "../src/Calculator";
+
+@TestSuite({
+    description: "Test all methods of the Calculator.ts class"
+  })
+export class CalculatorTest {
+  @Test({
+    description: "should evaluate the specified expression and return the sum"
+  })
+  public evaluatesExpression():void{
+    Calculator calculator = new Calculator();
+    let sum:number = calculator.evaluate("1+2+3");
+    expect(sum).to.equal(6);
+  }
+}
+```
+
+Compile the test; the TypeScript compiler creates a file `CalculatorTest.js`.
+
+## Run the test
+
+Run the test from the command line.
+
+```bash
+$ npm test
+```
