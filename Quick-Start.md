@@ -14,7 +14,7 @@ Create a new folder `juta-example` and run the npm `init` command:
 $ npm init
 ```
 
-Install the JUTA dependencies and a JUTA implemetation, such as [Tiger](https://github.com/pechemann/jec-tiger)
+Install the JUTA module and a JUTA implemetation, such as [Tiger](https://github.com/pechemann/jec-tiger)
 
 ```bash
 $ npm install jec-juta --save-dev
