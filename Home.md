@@ -6,7 +6,7 @@ Welcome to the jec-juta wiki!
 ## JUTA Usage and Idioms
 
 * Decorators
-   * [`@TestSuite`](#)
+   * [`@TestSuite`](./TestSuite-Decorator)
    * [`@Test`](#)
    * [`@BeforeClass`](#)
    * [`@AfterClass`](#)
