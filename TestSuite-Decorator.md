@@ -17,7 +17,7 @@ To ignore a test in the JUTA specification, you just set the `disabled` property
 
 ```javascript
 @TestSuite({
-  description: "My test suite description (currently disabled)",
+  description: "Test is ignored as a demonstration",
   disabled: true
 })
 export class MyClassToTest() {}
