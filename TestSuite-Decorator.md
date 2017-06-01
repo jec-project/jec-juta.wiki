@@ -1,0 +1,1 @@
+When a class is annotated with  `@TestSuite`, the tests in that class will be added to the test runner provided with the current JUTA implementation.
