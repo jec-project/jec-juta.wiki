@@ -6,10 +6,10 @@ Welcome to the jec-juta wiki!
 ## JUTA Usage and Idioms
 
 * Decorators
- * @TestSuite
- * @Test
- * @BeforeClass
- * @AfterClass
- * @Before
- * @After
- * @Async
+   * @TestSuite
+   * @Test
+   * @BeforeClass
+   * @AfterClass
+   * @Before
+   * @After
+   * @Async
