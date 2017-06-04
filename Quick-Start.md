@@ -14,11 +14,10 @@ Create a new folder `juta-example` and run the npm `init` command:
 $ npm init
 ```
 
-Install the JUTA module and a JUTA implemetation, such as [Tiger](https://github.com/pechemann/jec-tiger)
+Install the JUTA module:
 
 ```bash
 $ npm install jec-juta --save-dev
-$ npm install jec-tiger --save-dev
 ```
 
 In this example, we will use [Chai.js](http://chaijs.com/) as assertion library for our tests:
@@ -72,6 +71,12 @@ export class CalculatorTest {
 Compile the test; the TypeScript compiler creates a file `CalculatorTest.js`.
 
 ## Run the test
+
+Before running tests, you must install a JUTA implemetation, such as [Tiger](https://github.com/pechemann/jec-tiger)
+
+```bash
+$ npm install jec-tiger --save-dev
+```
 
 Run the test from the command line.
 
