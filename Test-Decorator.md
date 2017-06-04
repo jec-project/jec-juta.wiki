@@ -32,4 +32,7 @@ To ignore a test case in the JUTA specification, you just set the optional `disa
 }
 ```
 
-TestSuite-Decorator#test-execution-order
+## Test execution order
+
+By setting the [`testOrder`](./TestSuite-Decorator#test-execution-order) property of the `TestSuiteParams` interface, you can specify the execution order of test method invocations. 
+
