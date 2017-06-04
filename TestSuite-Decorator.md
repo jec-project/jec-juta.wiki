@@ -34,7 +34,7 @@ By setting the `testOrder` property of the `TestSuiteParams`, you can specify th
 
 | Value | Description |
 | --- | --- |
-| TestSorters.DEFAULT | the test runner use the default (not predictable) mechanism |
+| TestSorters.DEFAULT | the test runner uses the default (not predictable) mechanism |
 | TestSorters.NAME_ASCENDING | sorts the test methods by method name, in lexicographic order |
 | TestSorters.NAME_DESCENDING | sorts the test methods by method name, in inverted lexicographic order |
 | TestSorters.ORDER_ASCENDING | Sorts the test methods by using the order parameter of the TestParams interface, from lower to higher value |
