@@ -30,7 +30,7 @@ export class MyClassToTest() {}
 
 The JUTA specification does not specify the execution order of test method invocations. Any test runner uses by default a deterministic, but not predictable, order.
 
-By setting the `testOrder` optional property of the `TestSuiteParams`, you can specify the execution order of test method invocations. The `testOrder` property accepts all values defined by the `com.jec.juta.utils.TestsSorter` enum:
+By setting the `testOrder` optional property of the `TestSuiteParams` interface, you can specify the execution order of test method invocations. The `testOrder` property accepts all values defined by the `com.jec.juta.utils.TestsSorter` enum:
 
 | Value | Description |
 | --- | --- |
