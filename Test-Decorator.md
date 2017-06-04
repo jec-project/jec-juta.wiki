@@ -34,5 +34,29 @@ To ignore a test case in the JUTA specification, you just set the optional `disa
 
 ## Test execution order
 
-By setting the [`testOrder`](./TestSuite-Decorator#test-execution-order) property of the `TestSuiteParams` interface, you can specify the execution order of test method invocations. 
+By setting the [`testOrder`](./TestSuite-Decorator#test-execution-order) property of the `TestSuiteParams` interface, you can specify the execution order of test method invocations whithin a test suite.
+
+Moreover, by setting the `testOrder` property to `TestSorters.ORDER_ASCENDING` and `TestSorters.ORDER_DESCENDING` values, you can specify the execution order for each test. The `order` optional property of the `TestParams` interface defines the execution order of a test method invocations in the test suite:
+
+```javascript
+
+  @Test({
+    description: "This test case will be executed in third position",
+    order: 3
+  })
+  public myThirdTestMethod():void {}
+
+  @Test({
+    description: "This test case will be executed in first position",
+    order: 1
+  })
+  public myFirstTestMethod():void {}
+
+  @Test({
+    description: "This test case will be executed in second position",
+    order: 2
+  })
+  public mySecondTestMethod():void {}
+}
+```
 
