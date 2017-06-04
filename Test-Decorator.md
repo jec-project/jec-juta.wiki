@@ -36,7 +36,7 @@ To ignore a test case in the JUTA specification, you just set the optional `disa
 
 By setting the [`testOrder`](./TestSuite-Decorator#test-execution-order) property of the `TestSuiteParams` interface, you can specify the execution order of test method invocations whithin a test suite.
 
-Moreover, by setting the `testOrder` property to `TestSorters.ORDER_ASCENDING` and `TestSorters.ORDER_DESCENDING` values, you can specify the execution order for each test. The `order` optional property of the `TestParams` interface defines the execution order of a test method invocations in the test suite:
+Moreover, by setting the `testOrder` property to `TestSorters.ORDER_ASCENDING`, or `TestSorters.ORDER_DESCENDING`, you can specify the execution order for each test. Thus, the `order` optional property of the `TestParams` interface defines the execution order of a test method invocations in the test suite:
 
 ```javascript
 
