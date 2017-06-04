@@ -8,7 +8,7 @@ Welcome to the jec-juta wiki!
 * [Assertions](./Assertions)
 * Decorators
    * [`@TestSuite`](./TestSuite-Decorator)
-   * [`@Test`](#)
+   * [`@Test`](./Test-Decorator)
    * [`@BeforeClass`](#)
    * [`@AfterClass`](#)
    * [`@Before`](#)
