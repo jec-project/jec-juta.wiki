@@ -11,7 +11,7 @@ The JUTA specification indicates that you must provide the description of a test
 export class MyClassToTest() {
 
   @Test({
-    description: "My test case description"
+    description: "Test is ignored as a demonstration"
   })
   public myTestMethod():void {}
 }
