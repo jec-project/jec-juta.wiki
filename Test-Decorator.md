@@ -55,7 +55,7 @@ public mySecondTestMethod():void {}
 
 ### `@Async` decorator
 
-You can easily test asynchronous code by using the Async decorator, associated to a callback method. Once the test is complete, you just invoke the callback method.
+You can easily test asynchronous code by using the `@Async` decorator, associated with a callback method. Once the test is complete, you just invoke the callback method.
 
 ```javascript
 @Test({
