@@ -12,7 +12,7 @@ Welcome to the jec-juta wiki!
    * [`@Async`](./Asynchronous-Testing#async-decorator)
 * [Test Fixtures](./Test-Fixtures)
    * [`@BeforeClass`](./Test-Fixtures#beforeclass-decorator)
-   * [`@AfterClass`]./Test-Fixtures(#afterclass-decorator)
+   * [`@AfterClass`](./Test-Fixtures#afterclass-decorator)
    * [`@Before`](./Test-Fixtures#before-decorator)
    * [`@After`](./Test-Fixtures#after-decorator)
 * [Asynchronous Testing](./Asynchronous-Testing)
