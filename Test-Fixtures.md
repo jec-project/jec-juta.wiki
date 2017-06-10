@@ -31,6 +31,26 @@ export class MyClassTest {
 
 ## `@AfterClass` decorator
 
+The `@AfterClass` decorator allows to invoke a method after all the `@Test` methods of a test class have been run. You typically use this decorator to reset behaviour of components shared by test methods, such as closing connection to a data base, etc..
+
+```javascript
+@TestSuite({
+  description: "My test suite"
+})
+export class MyClassTest {
+  
+  @AfterClass({
+    description: "should be run after 'methodToTest'"
+  })
+  public resetTest():void {}
+
+  @Test({
+    description: "should be run before 'resetTest'"
+  })
+  public methodToTest():void {}
+}
+```
+
 ## `@Before` decorator
 
 ## `@After` decorator
