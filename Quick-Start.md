@@ -72,7 +72,7 @@ Compile the test; the TypeScript compiler creates a file `CalculatorTest.js`.
 
 ## Run the test
 
-Before running tests, you must install a JUTA implemetation, such as [Tiger](https://github.com/pechemann/jec-tiger)
+Before running tests, you must install a JUTA implemetation, such as [Tiger](https://github.com/pechemann/jec-tiger).
 
 ```bash
 $ npm install jec-tiger --save-dev
