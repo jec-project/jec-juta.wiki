@@ -1,6 +1,6 @@
 When a public void method is annotated with `@Test`, it can be run as a test case.
 
-## Test suite description
+## Test description
 
 The JUTA specification indicates that you must provide the description of a test case. You describe a test case by using the `description` property of the `TestParams` interface:
 
