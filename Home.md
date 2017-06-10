@@ -13,5 +13,5 @@ Welcome to the jec-juta wiki!
    * [`@AfterClass`](#)
    * [`@Before`](#)
    * [`@After`](#)
-   * [`@Async`](./Test-Decorator#async-decorator)
-* [Asynchronous Testing](#)
+   * [`@Async`](./Asynchronous-Testing#async-decorator)
+* [Asynchronous Testing](./Asynchronous-Testing)
