@@ -6,7 +6,7 @@ The JUTA specification indicates that you must provide the description of a test
 
 ```javascript
 @Test({
-  description: "Test is ignored as a demonstration"
+  description: "test is ignored as a demonstration"
 })
 public myTestMethod():void {}
 ```
@@ -19,7 +19,7 @@ To ignore a test case in the JUTA specification, you just set the optional `disa
 
 ```javascript
 @Test({
-  description: "My test case description",
+  description: "my test case description",
   disabled: true
 })
 public myTestMethod():void {}
@@ -33,22 +33,34 @@ Moreover, by setting the `testOrder` property to `TestSorters.ORDER_ASCENDING`, 
 
 ```javascript
 @Test({
-  description: "This test case will be executed in third position",
+  description: "this test case should be executed in third position",
   order: 3
 })
 public myThirdTestMethod():void {}
 
 @Test({
-  description: "This test case will be executed in first position",
+  description: "this test case should be executed in first position",
   order: 1
 })
 public myFirstTestMethod():void {}
 
 @Test({
-  description: "This test case will be executed in second position",
+  description: "this test case should be executed in second position",
   order: 2
 })
 public mySecondTestMethod():void {}
 ```
 
 ## Repeating tests
+
+Sometimes, you may want to run certain tests repeatedly (e.g. measure performance, diagnose intermittent problems, etc.).
+The JUTA specification makes this easy by introducing the `repeat` optional property of the `TestParams` interface. This parameter specifies the number of repetitions for a `@Test` method.
+
+```javascript
+@Test({
+  description: "should be repeated 5 times",
+  repeat: 5
+})
+public myTestMethod():void {}
+```
+
