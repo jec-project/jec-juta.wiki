@@ -53,4 +53,29 @@ export class MyClassTest {
 
 ## `@Before` decorator
 
+The `@Before` decorator allows to invoke a method before running each `@Test` methods of a test class. If you need to initialize the same data for each test, you put that data in instance variables and initialize them in a `@Before` setUp method.
+
+```javascript
+@TestSuite({
+  description: "My test suite"
+})
+export class MyClassTest {
+  
+  @Before({
+    description: "should be run before 'method1ToTest' and 'method2ToTest'"
+  })
+  public initTest():void {}
+
+  @Test({
+    description: "should be run immediately after 'initTest'"
+  })
+  public method1ToTest():void {}
+
+  @Test({
+    description: "should be run immediately after 'initTest'"
+  })
+  public method2ToTest():void {}
+}
+```
+
 ## `@After` decorator
