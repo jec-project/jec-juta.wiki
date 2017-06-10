@@ -9,9 +9,10 @@ Welcome to the jec-juta wiki!
 * Decorators
    * [`@TestSuite`](./TestSuite-Decorator)
    * [`@Test`](./Test-Decorator)
+   * [`@Async`](./Asynchronous-Testing#async-decorator)
+* [Test Fixtures](./Test-Fixtures)
    * [`@BeforeClass`](#)
    * [`@AfterClass`](#)
    * [`@Before`](#)
    * [`@After`](#)
-   * [`@Async`](./Asynchronous-Testing#async-decorator)
 * [Asynchronous Testing](./Asynchronous-Testing)
