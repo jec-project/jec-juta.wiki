@@ -15,11 +15,11 @@ public myTestMethod(@Async done:Function):void {
 ```
 
 The `@Async` decorator can be passed as parameter of methods associated with the following decorators:
-- `@Test`
-- `@BeforeClass`
-- `@Before`
-- `@AfterClass`
-- `@After`
+- [`@Test`](./Test-Decorator)
+- [`@BeforeClass`](./Test-Fixtures#beforeclass-decorator)
+- [`@Before`](./Test-Fixtures#before-decorator)
+- [`@AfterClass`](./Test-Fixtures#afterclass-decorator)
+- [`@After`](./Test-Fixtures#after-decorator)
 
 ## Timeout parameter
 
@@ -40,10 +40,10 @@ public myTestMethod(@Async done:Function):void {
 ```
 
 The `timeout` parameter can be used with the following decorators:
-- `@Test`
-- `@BeforeClass`
-- `@Before`
-- `@AfterClass`
-- `@After`
+- [`@Test`](./Test-Decorator)
+- [`@BeforeClass`](./Test-Fixtures#beforeclass-decorator)
+- [`@Before`](./Test-Fixtures#before-decorator)
+- [`@AfterClass`](./Test-Fixtures#afterclass-decorator)
+- [`@After`](./Test-Fixtures#after-decorator)
 
 
