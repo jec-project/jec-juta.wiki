@@ -1,6 +1,6 @@
 > A software test fixture sets up the system for the testing process by providing it with all the necessary code to initialize it, thereby satisfying whatever preconditions there may be. [_[Wikipedia]_](https://en.wikipedia.org/wiki/Test_fixture)
 
-JUTA provides decorators so that test classes can have fixture to setup you test environments.
+JUTA provides decorators so that test classes can have fixture to setup your test environments.
 There are four fixture annotations:
 * [`@BeforeClass`](#beforeclass-decorator)
 * [`@AfterClass`](#afterclass-decorator)
@@ -53,7 +53,7 @@ export class MyClassTest {
 
 ## `@Before` decorator
 
-The `@Before` decorator allows to invoke a method before running each `@Test` methods of a test class. If you need to initialize the same data for each test, you put that data in instance variables and initialize them in a `@Before` setUp method.
+The `@Before` decorator allows to invoke a method before running each `@Test` methods of a test class. If you need to initialize the same data for each test, you put that data in instance variables and initialize them in a `@Before` setup method.
 
 ```javascript
 @TestSuite({
@@ -79,3 +79,18 @@ export class MyClassTest {
 ```
 
 ## `@After` decorator
+
+The `@After` decorator allows to invoke a method after running each `@Test` methods of a test class. If you need to clean up data after each test, you put that data in instance variables and reset them in a `@After` method.
+
+## Test invocation example
+
+The call sequence for a class with two test methods and all the fixture decorators is:
+
+1. Call `@BeforeClass` _(init test suite)_
+2. Call `@Before` _(init test data)_
+3. Call `@Test` method test1
+4. Call `@After` _(reset test data)_
+5. Call `@Before` _(init test data)_
+6. Call `@Test` method test2
+7. Call `@After` _(reset test data)_
+1. Call `@AfterClass` _(reset test suite)_
