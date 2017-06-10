@@ -51,3 +51,26 @@ public myFirstTestMethod():void {}
 public mySecondTestMethod():void {}
 ```
 
+## Asynchronous testing
+
+### `@Async` decorator
+
+### Timeout parameter on `@Test` decorator
+
+Asynchronous test can be automatically failed when they take too long to complete, depending on each JUTA implementation.
+JUTA allows you optionally specify timeout in milliseconds to cause a test method to fail if it takes longer than that number of milliseconds. Thus, you can extend the amount of time to deal with asynchronous tests unpredictable durations.
+
+```javascript
+@Test({
+  description: "My long test case description",
+  timeout: 6000
+})
+public myTestMethod(@Asunc done:Function):void {
+  db.findUser(10, (result:User)=> {
+    expect(user.name).to.equal("DOE");
+    done();
+  });
+}
+```
+
+
