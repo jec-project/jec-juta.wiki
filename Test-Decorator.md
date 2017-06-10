@@ -54,7 +54,9 @@ public mySecondTestMethod():void {}
 ## Repeating tests
 
 Sometimes, you may want to run certain tests repeatedly (e.g. measure performance, diagnose intermittent problems, etc.).
-The JUTA specification makes this easy by introducing the `repeat` optional property of the `TestParams` interface. This parameter specifies the number of repetitions for a `@Test` method.
+The JUTA specification makes this easy by introducing the `repeat` optional property of the `TestParams` interface.
+
+This parameter specifies the number of repetitions for a `@Test` method:
 
 ```javascript
 @Test({
