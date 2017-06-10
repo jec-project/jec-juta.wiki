@@ -1,0 +1,1 @@
+> A software test fixture sets up the system for the testing process by providing it with all the necessary code to initialize it, thereby satisfying whatever preconditions there may be.[Test fixture, Wikipedia](https://en.wikipedia.org/wiki/Test_fixture)
