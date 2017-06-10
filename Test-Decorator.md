@@ -50,3 +50,5 @@ public myFirstTestMethod():void {}
 })
 public mySecondTestMethod():void {}
 ```
+
+## Repeating tests
