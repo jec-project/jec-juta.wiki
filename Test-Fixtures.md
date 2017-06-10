@@ -82,6 +82,29 @@ export class MyClassTest {
 
 The `@After` decorator allows to invoke a method after running each `@Test` methods of a test class. If you need to clean up data after each test, you put that data in instance variables and reset them in a `@After` method.
 
+```javascript
+@TestSuite({
+  description: "My test suite"
+})
+export class MyClassTest {
+  
+  @After({
+    description: "should be run after 'method1ToTest' and 'method2ToTest'"
+  })
+  public resetTest():void {}
+
+  @Test({
+    description: "should be run just before 'resetTest'"
+  })
+  public method1ToTest():void {}
+
+  @Test({
+    description: "should be run just before 'resetTest'"
+  })
+  public method2ToTest():void {}
+}
+```
+
 ## Test invocation example
 
 The call sequence for a class with two test methods and all the fixture decorators is:
