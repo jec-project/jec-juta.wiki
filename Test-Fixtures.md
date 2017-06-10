@@ -9,6 +9,24 @@ There are four fixture annotations:
 
 ## `@BeforeClass` decorator
 
+The `@BeforeClass` decorator allows to invoke a method before running all `@Test` methods of a test class. You typically use this decorator to initialize behaviour of components shared by test methods, such as connection to a data base, etc..
+
+@TestSuite({
+  description: "My test suite"
+})
+export class MyClassTest {
+  
+  @BeforeClass({
+    description: "should be run before 'methodToTest'"
+  })
+  public initTest():void {}
+
+  @Test({
+    description: "should be run after 'initTest'"
+  })
+  public methodToTest():void {}
+}
+
 ## `@AfterClass` decorator
 
 ## `@Before` decorator
