@@ -16,3 +16,4 @@ Welcome to the jec-juta wiki!
    * [`@Before`](./Test-Fixtures#before-decorator)
    * [`@After`](./Test-Fixtures#after-decorator)
 * [Asynchronous Testing](./Asynchronous-Testing)
+* [Ignoring Tests](./Ignoring-Tests)
