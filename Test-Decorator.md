@@ -55,6 +55,20 @@ public mySecondTestMethod():void {}
 
 ### `@Async` decorator
 
+You can easily test asynchronous code by using the Async decorator, associated to a callback method. Once the test is complete, you just invoke the callback method.
+
+```javascript
+@Test({
+  description: "My asynchronous test case description"
+})
+public myTestMethod(@Async done:Function):void {
+  db.findUser(10, (result:User)=> {
+    expect(user.name).to.equal("DOE");
+    done();
+  });
+}
+```
+
 ### Timeout parameter on `@Test` decorator
 
 Asynchronous test can be automatically failed when they take too long to complete, depending on each JUTA implementation.
