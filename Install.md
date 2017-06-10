@@ -20,4 +20,4 @@ JEC JUTA provides an abstraction layer for writing unit test based upon the [Typ
 
 The default JEC JUTA Implementation is the Tiger framework. For more information about the Tiger framework, please visit the [jec-tiger](https://github.com/pechemann/jec-tiger) project page.
 
-You can see JUTA and [Tiger](https://github.com/pechemann/jec-tiger) in action by downloading the *Tiger sample application* [here](https://github.com/pechemann/jec-sample-tiger).
+You can see JUTA and [Tiger](https://github.com/pechemann/jec-tiger) in action by downloading the [**Tiger sample application here**](https://github.com/pechemann/jec-sample-tiger).
