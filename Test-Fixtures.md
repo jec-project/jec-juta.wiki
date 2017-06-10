@@ -2,8 +2,8 @@
 
 JUTA provides decorators so that test classes can have fixture to setup you test environments.
 There are four fixture annotations:
-* [`@BeforeClass`](#beforeClass-decorator)
-* [`@AfterClass`](#afterClass-decorator)
+* [`@BeforeClass`](#beforeclass-decorator)
+* [`@AfterClass`](#afterclass-decorator)
 * [`@Before`](#before-decorator)
 * [`@After`](#after-decorator)
 
