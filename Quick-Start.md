@@ -29,7 +29,7 @@ $ npm install @types/chai --save-dev
 
 ### JUTA Decorators
 
-JUTA testing classes are written in TypeScript and are based upon decorators defined by the JUTA specification.
+JUTA test classes are written in TypeScript and are based upon decorators defined by the JUTA specification.
 To use JUTA decorators, you must enable the `experimentalDecorators` option of the TypeScript compiler in your `tsconfig.json` file:
 
 ```json
