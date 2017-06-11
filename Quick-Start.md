@@ -27,6 +27,20 @@ $ npm install chai --save-dev
 $ npm install @types/chai --save-dev
 ```
 
+### JUTA Decorators
+
+JUTA testing classes are written in TypeScript and are based upon decorators defined by the JUTA specification.
+To use JUTA decorators, you must enable the `experimentalDecorators` option of the TypeScript compiler in your `tsconfig.json` file:
+
+```json
+{
+  "compilerOptions": {
+     "target": "ES6",
+      "experimentalDecorators": true
+  }
+}
+```
+
 ## Create the class under test
 
 Create a new `src` folder with a `Calculator.ts` file and copy the following code to this file:
