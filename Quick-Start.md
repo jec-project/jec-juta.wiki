@@ -4,7 +4,7 @@ This small example shows you how to write a unit test. You need to have a functi
 * [TypeScript](https://www.typescriptlang.org/)
 * [Visual Studio Code](https://code.visualstudio.com/)
 
-We assume that you are familiar with Node.js, npm and TypeScript.
+**We assume that you are familiar with Node.js, npm and TypeScript.**
 
 ## Preparation
 
