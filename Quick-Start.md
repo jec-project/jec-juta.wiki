@@ -99,6 +99,8 @@ Once you have [installed the JUTA implementation](https://github.com/pechemann/j
 $ npm test
 ```
 
+The output is:
+
 ```bash
 Test all methods of the Calculator.ts class
   √ evaluatesExpression: should evaluate the specified expression and return the sum
