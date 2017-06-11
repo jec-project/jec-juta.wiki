@@ -102,6 +102,17 @@ $ npm test
 The output is:
 
 ```bash
+[06/11/17 10:30:23.293][TIGER] INFO: Tiger start
+[06/11/17 10:30:23.302][TIGER] INFO: new source path added: test
+[06/11/17 10:30:23.303][TIGER] INFO: new watcher set
+[06/11/17 10:30:23.303][TIGER] INFO: new processor added: TigerAutowireProcessor
+[06/11/17 10:30:23.304][TIGER] INFO: lookup process start
+[06/11/17 10:30:23.453][TIGER] INFO: autowired test suite detected: source file='CalculatorTest'
+[06/11/17 10:30:23.454][TIGER] INFO: lookup process complete
+[06/11/17 10:30:23.456][TIGER] INFO: test suite run: CalculatorTest
+[06/11/17 10:30:23.460][TIGER] INFO: test suite complete
+[06/11/17 10:30:23.462][TIGER] INFO: Tiger complete
+
 Test all methods of the Calculator.ts class
   √ evaluatesExpression: should evaluate the specified expression and return the sum
 
