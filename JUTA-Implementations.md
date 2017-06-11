@@ -1,0 +1,13 @@
+JUTA is one of the specifications defined by the [JavaScript Entreprise Container](https://github.com/pechemann/JEC) _(JEC)_ project.
+The aim of JEC is to provide abstraction layers to standardize and to add portability to JavaScript applications.
+
+You do not need to embed a JUTA implementation within your project to write unit tests; but you must have one installed to run them.
+
+
+## List of JUTA implementations
+
+The following table contains the list of available JUTA implementations:
+
+
+
+
