@@ -6,8 +6,10 @@ You do not need to embed a JUTA implementation within your project to write unit
 
 ## List of JUTA implementations
 
-The following table contains the list of available JUTA implementations:
+The following table contains the list of available JUTA implementations, with their characteristics:
 
-
+| Name | Description | Project Page | Unit Testing Framework |
+| --- | --- | --- | --- |
+| Tiger | The default implementation of JUTA | [jec-tiger](https://github.com/pechemann/jec-tiger) | [Mocha.js](https://mochajs.org/) |
 
 
