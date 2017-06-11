@@ -61,7 +61,7 @@ export class CalculatorTest {
     description: "should evaluate the specified expression and return the sum"
   })
   public evaluatesExpression():void{
-    Calculator calculator = new Calculator();
+    let calculator:Calculator = new Calculator();
     let sum:number = calculator.evaluate("1+2+3");
     expect(sum).to.equal(6);
   }
