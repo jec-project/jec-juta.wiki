@@ -2,6 +2,7 @@ Welcome to the jec-juta wiki!
 
 * [Install](./Install)
 * [Quick Start](./Quick-Start)
+* [JUTA Implementations](./JUTA-Implementations)
 
 ## JUTA Usage and Idioms
 
