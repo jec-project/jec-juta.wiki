@@ -90,10 +90,18 @@ Before running tests, you must install a JUTA implemetation, such as [Tiger](htt
 
 ```bash
 $ npm install jec-tiger --save-dev
+$ npm install mocha --save-dev
 ```
 
 Once you have [installed the JUTA implementation](https://github.com/pechemann/jec-tiger#tiger-framework-initialization), run the test from the command line.
 
 ```bash
 $ npm test
+```
+
+```bash
+Test all methods of the Calculator.ts class
+  √ evaluatesExpression: should evaluate the specified expression and return the sum
+
+  1 passing (15ms)
 ```
