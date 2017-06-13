@@ -11,6 +11,8 @@ Welcome to the jec-juta wiki!
    * [`@TestSuite`](./TestSuite-Decorator)
    * [`@Test`](./Test-Decorator)
    * [`@Async`](./Asynchronous-Testing#async-decorator)
+   * `@Parameter`
+   * `@Parameters`
 * [Test Fixtures](./Test-Fixtures)
    * [`@BeforeClass`](./Test-Fixtures#beforeclass-decorator)
    * [`@AfterClass`](./Test-Fixtures#afterclass-decorator)
