@@ -3,6 +3,7 @@ The aim of JEC is to provide abstraction layers to standardize, and to add porta
 
 You do not need to embed a JUTA implementation within your project to write unit tests; but you must have one installed to run them.
 
+![JUTA Abstraction Layers](https://github.com/pechemann/jec-juta/blob/master/docs/assets/juta-abstraction-layers.png)
 
 ## List of JUTA implementations
 
