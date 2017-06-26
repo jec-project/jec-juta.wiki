@@ -9,6 +9,7 @@ Welcome to the jec-juta wiki!
 * [Assertions](./Assertions)
 * Decorators
    * [`@TestSuite`](./TestSuite-Decorator)
+   * `@TestSuitesConfig`
    * [`@Test`](./Test-Decorator)
    * [`@Async`](./Asynchronous-Testing#async-decorator)
    * `@Parameter`
