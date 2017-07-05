@@ -24,3 +24,4 @@ Welcome to the jec-juta wiki!
 * [Asynchronous Testing](./Asynchronous-Testing)
 * [Ignoring Tests](./Ignoring-Tests)
 * Test Classes Instanciation Policy
+* Scenario Testing With JUTA
