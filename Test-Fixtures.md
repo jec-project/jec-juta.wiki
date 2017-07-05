@@ -2,14 +2,16 @@
 
 JUTA provides decorators so that test classes can have fixture to setup your test environments.
 There are four fixture annotations:
-* [`@BeforeClass`](#beforeclass-decorator)
-* [`@AfterClass`](#afterclass-decorator)
+* `@BeforeClass`
+* `@AfterClass`
+* [`@BeforeAll`](#beforeall-decorator)
+* [`@AfterAll`](#afterall-decorator)
 * [`@Before`](#before-decorator)
 * [`@After`](#after-decorator)
 
-## `@BeforeClass` decorator
+## `@BeforeAll` decorator
 
-The `@BeforeClass` decorator allows to invoke a method before running all `@Test` methods of a test class. You typically use this decorator to initialize behaviour of components shared by test methods, such as connection to a data base, etc..
+The `@BeforeAll` decorator allows to invoke a method before running all `@Test` methods of a test class. You typically use this decorator to initialize behaviour of components shared by test methods, such as connection to a data base, etc..
 
 ```javascript
 @TestSuite({
@@ -17,7 +19,7 @@ The `@BeforeClass` decorator allows to invoke a method before running all `@Test
 })
 export class MyClassTest {
   
-  @BeforeClass({
+  @BeforeAll({
     description: "should be run before 'methodToTest'"
   })
   public initTest():void {}
@@ -29,9 +31,9 @@ export class MyClassTest {
 }
 ```
 
-## `@AfterClass` decorator
+## `@AfterAll` decorator
 
-The `@AfterClass` decorator allows to invoke a method after all the `@Test` methods of a test class have been run. You typically use this decorator to reset behaviour of components shared by test methods, such as closing connection to a data base, etc..
+The `@AfterAll` decorator allows to invoke a method after all the `@Test` methods of a test class have been run. You typically use this decorator to reset behaviour of components shared by test methods, such as closing connection to a data base, etc..
 
 ```javascript
 @TestSuite({
@@ -39,7 +41,7 @@ The `@AfterClass` decorator allows to invoke a method after all the `@Test` meth
 })
 export class MyClassTest {
   
-  @AfterClass({
+  @AfterAll({
     description: "should be run after 'methodToTest'"
   })
   public resetTest():void {}
@@ -109,11 +111,13 @@ export class MyClassTest {
 
 The call sequence for a class with two test methods and all the fixture decorators is:
 
-1. Call `@BeforeClass` _(init test suite)_
-2. Call `@Before` _(init test data)_
-3. Call `@Test` method test1
-4. Call `@After` _(reset test data)_
-5. Call `@Before` _(init test data)_
-6. Call `@Test` method test2
-7. Call `@After` _(reset test data)_
-1. Call `@AfterClass` _(reset test suite)_
+1. Call `@BeforeClass` _(static init test suite)_
+2. Call `@BeforeAll` _(init test suite)_
+3. Call `@Before` _(init test data)_
+4. Call `@Test` method test1
+5. Call `@After` _(reset test data)_
+6. Call `@Before` _(init test data)_
+7. Call `@Test` method test2
+8. Call `@After` _(reset test data)_
+9. Call `@AfterAll` _(reset test suite)_
+10. Call `@AfterClass` _(static reset test suite)_
