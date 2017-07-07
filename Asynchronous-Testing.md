@@ -41,8 +41,10 @@ public myTestMethod(@Async done:Function):void {
 
 The `timeout` parameter can be used with the following decorators:
 - [`@Test`](./Test-Decorator)
+- [`@BeforeAll`](./Test-Fixtures#beforeall-decorator)
 - [`@BeforeClass`](./Test-Fixtures#beforeclass-decorator)
 - [`@Before`](./Test-Fixtures#before-decorator)
+- [`@AfterAll`](./Test-Fixtures#afterall-decorator)
 - [`@AfterClass`](./Test-Fixtures#afterclass-decorator)
 - [`@After`](./Test-Fixtures#after-decorator)
 
