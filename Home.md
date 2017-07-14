@@ -25,3 +25,4 @@ Welcome to the jec-juta wiki!
 * [Ignoring Tests](./Ignoring-Tests)
 * Test Classes Instanciation Policy
 * Scenario Testing With JUTA
+* Working With Test Groups
