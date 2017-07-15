@@ -48,3 +48,5 @@ By setting the `testOrder` optional property of the `TestSuiteParams` interface,
 })
 export class MyClassToTest() {}
 ```
+
+## Test Class Instanciation Policy
