@@ -11,11 +11,53 @@ There are four fixture annotations:
 
 ## `@BeforeClass` decorator
 
-This decorator is ignored when the [`instantiationPolicy`](./TestSuite-Decorator#instantiation-policy) property is not specified, or set to `InstantiationPolicy.SINGLE`.
+The `@BeforeClass` decorator allows to invoke a **static** method before running all `@Test` methods of a test class. You typically use this decorator to initialize behaviour of components shared by test methods, such as connection to a data base, etc..
+
+```javascript
+@TestSuite({
+  description: "My test suite",
+  instantiationPolicy: InstantiationPolicy.SINGLE
+})
+export class MyClassTest {
+  
+  @BeforeClass({
+    description: "should be run before 'methodToTest'"
+  })
+  public static initTest():void {}
+
+  @Test({
+    description: "should be run after 'initTest'"
+  })
+  public methodToTest():void {}
+}
+```
+
+This decorator is ignored when the [`instantiationPolicy`](./TestSuite-Decorator#instantiation-policy) property is not specified, or set to `InstantiationPolicy.MULTIPLE`.
 
 ## `@AfterClass` decorator
 
-This decorator is ignored when the [`instantiationPolicy`](./TestSuite-Decorator#instantiation-policy) property is not specified, or set to `InstantiationPolicy.SINGLE`.
+The `@AfterClass` decorator allows to invoke a **static** method after all the `@Test` methods of a test class have been run. You typically use this decorator to reset behaviour of components shared by test methods, such as closing connection to a data base, etc..
+
+```javascript
+@TestSuite({
+  description: "My test suite",
+  instantiationPolicy: InstantiationPolicy.SINGLE
+})
+export class MyClassTest {
+  
+  @AfterClass({
+    description: "should be run after 'methodToTest'"
+  })
+  public static resetTest():void {}
+
+  @Test({
+    description: "should be run before 'resetTest'"
+  })
+  public methodToTest():void {}
+}
+```
+
+This decorator is ignored when the [`instantiationPolicy`](./TestSuite-Decorator#instantiation-policy) property is not specified, or set to `InstantiationPolicy.MULTIPLE`.
 
 ## `@BeforeAll` decorator
 
@@ -39,7 +81,7 @@ export class MyClassTest {
 }
 ```
 
-This decorator is ignored when the [`instantiationPolicy`](./TestSuite-Decorator#instantiation-policy) property is set to `InstantiationPolicy.MULTIPLE`.
+This decorator is ignored when the [`instantiationPolicy`](./TestSuite-Decorator#instantiation-policy) property is set to `InstantiationPolicy.SINGLE`.
 
 ## `@AfterAll` decorator
 
@@ -63,7 +105,7 @@ export class MyClassTest {
 }
 ```
 
-This decorator is ignored when the [`instantiationPolicy`](./TestSuite-Decorator#instantiation-policy) property is set to `InstantiationPolicy.MULTIPLE`.
+This decorator is ignored when the [`instantiationPolicy`](./TestSuite-Decorator#instantiation-policy) property is set to `InstantiationPolicy.SINGLE`.
 
 ## `@Before` decorator
 
