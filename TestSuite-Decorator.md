@@ -49,7 +49,7 @@ By setting the `testOrder` optional property of the `TestSuiteParams` interface,
 export class MyClassToTest() {}
 ```
 
-## Test Class Instantiation Policy
+## Instantiation Policy
 
 Instantiation policy allows developers to specify behavior of test isolation principle. By default, JUTA creates a single instance to execute all tests in a test suite.
 
