@@ -23,6 +23,6 @@ Welcome to the jec-juta wiki!
    * [`@After`](./Test-Fixtures#after-decorator)
 * [Asynchronous Testing](./Asynchronous-Testing)
 * [Ignoring Tests](./Ignoring-Tests)
-* Test Classes Instanciation Policy
+* Test Classes Instantiation Policy
 * Scenario Testing With JUTA
 * Working With Test Groups
