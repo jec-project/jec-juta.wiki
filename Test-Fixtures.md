@@ -31,7 +31,7 @@ export class MyClassTest {
 }
 ```
 
-**This decorator is ignored when the [`instantiationPolicy`](./TestSuite-Decorator#instantiation-policy) property is set to `InstantiationPolicy.MULTIPLE`.**
+This decorator is ignored when the [`instantiationPolicy`](./TestSuite-Decorator#instantiation-policy) property is set to `InstantiationPolicy.MULTIPLE`.
 
 ## `@AfterAll` decorator
 
@@ -55,7 +55,7 @@ export class MyClassTest {
 }
 ```
 
-**This decorator is ignored when the [`instantiationPolicy`](./TestSuite-Decorator#instantiation-policy) property is set to `InstantiationPolicy.MULTIPLE`.**
+This decorator is ignored when the [`instantiationPolicy`](./TestSuite-Decorator#instantiation-policy) property is set to `InstantiationPolicy.MULTIPLE`.
 
 ## `@Before` decorator
 
