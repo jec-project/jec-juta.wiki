@@ -31,6 +31,8 @@ export class MyClassTest {
 }
 ```
 
+**This decorator is ignored when the [`instantiationPolicy`](./TestSuite-Decorator#instantiation-policy) property is set to `InstantiationPolicy.MULTIPLE`.**
+
 ## `@AfterAll` decorator
 
 The `@AfterAll` decorator allows to invoke a method after all the `@Test` methods of a test class have been run. You typically use this decorator to reset behaviour of components shared by test methods, such as closing connection to a data base, etc..
@@ -52,6 +54,8 @@ export class MyClassTest {
   public methodToTest():void {}
 }
 ```
+
+**This decorator is ignored when the [`instantiationPolicy`](./TestSuite-Decorator#instantiation-policy) property is set to `InstantiationPolicy.MULTIPLE`.**
 
 ## `@Before` decorator
 
