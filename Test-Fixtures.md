@@ -2,12 +2,20 @@
 
 JUTA provides decorators so that test classes can have fixture to setup your test environments.
 There are four fixture annotations:
-* `@BeforeClass`
-* `@AfterClass`
+* [`@BeforeClass`](#beforeclass-decorator)
+* [`@AfterClass`](#afterclass-decorator)
 * [`@BeforeAll`](#beforeall-decorator)
 * [`@AfterAll`](#afterall-decorator)
 * [`@Before`](#before-decorator)
 * [`@After`](#after-decorator)
+
+## `@BeforeClass` decorator
+
+This decorator is ignored when the [`instantiationPolicy`](./TestSuite-Decorator#instantiation-policy) property is not specified, or set to `InstantiationPolicy.SINGLE`.
+
+## `@AfterClass` decorator
+
+This decorator is ignored when the [`instantiationPolicy`](./TestSuite-Decorator#instantiation-policy) property is not specified, or set to `InstantiationPolicy.SINGLE`.
 
 ## `@BeforeAll` decorator
 
