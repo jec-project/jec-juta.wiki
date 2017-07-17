@@ -49,4 +49,16 @@ By setting the `testOrder` optional property of the `TestSuiteParams` interface,
 export class MyClassToTest() {}
 ```
 
-## Test Class Instanciation Policy
+## Test Class Instantiation Policy
+
+Instantiation policy allows developers to specify behavior of test isolation principle. By default, JUTA creates a single instance to execute all tests in a test suite.
+
+By setting the optional `instantiationPolicy` property of the `TestSuiteParams` interface to `InstantiationPolicy.MULTIPLE`, you can force the test runner to create a new instance of the test class for each test.
+
+```javascript
+@TestSuite({
+  description: "Each test is executed in a new instance of the MyClassToTest class",
+  instantiationPolicy: InstantiationPolicy.MULTIPLE
+})
+export class MyClassToTest() {}
+```
