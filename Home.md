@@ -15,8 +15,8 @@ Welcome to the jec-juta wiki!
    * `@Parameter`
    * `@Parameters`
 * [Test Fixtures](./Test-Fixtures)
-   * `@BeforeClass`
-   * `@AfterClass`
+   * [`@BeforeClass`](./Test-Fixtures#beforeclass-decorator)
+   * [`@AfterClass`](./Test-Fixtures#afterclass-decorator)
    * [`@BeforeAll`](./Test-Fixtures#beforeall-decorator)
    * [`@AfterAll`](./Test-Fixtures#afterall-decorator)
    * [`@Before`](./Test-Fixtures#before-decorator)
