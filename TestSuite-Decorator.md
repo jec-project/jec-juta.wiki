@@ -63,4 +63,4 @@ By setting the optional `instantiationPolicy` property of the `TestSuiteParams` 
 export class MyClassToTest() {}
 ```
 
-For more details, please refer to [Test Classes Instantiation Policy](Test-Classes-Instantiation-Policy).
+For more details, please refer to [Test Classes Instantiation Policy](./Test-Classes-Instantiation-Policy).
