@@ -166,7 +166,7 @@ export class MyClassTest {
 The call sequence for a class with two test methods and all the fixture decorators is:
 
 1. Call `@BeforeClass` _(`InstantiationPolicy.MULTIPLE`: static init test suite)_
-2. Call `@BeforeAll` _(`InstantiationPolicy.MULTIPLE`: init test suite)_
+2. Call `@BeforeAll` _(`InstantiationPolicy.SINGLE`: init test suite)_
 3. Call `@Before` _(init test data)_
 4. Call `@Test` method test1
 5. Call `@After` _(reset test data)_
