@@ -16,7 +16,7 @@ The `@BeforeClass` decorator allows to invoke a **static** method before running
 ```javascript
 @TestSuite({
   description: "My test suite",
-  instantiationPolicy: InstantiationPolicy.SINGLE
+  instantiationPolicy: InstantiationPolicy.MULTIPLE
 })
 export class MyClassTest {
   
@@ -32,7 +32,7 @@ export class MyClassTest {
 }
 ```
 
-This decorator is ignored when the [`instantiationPolicy`](./TestSuite-Decorator#instantiation-policy) property is not specified, or set to `InstantiationPolicy.MULTIPLE`.
+This decorator is ignored when the [`instantiationPolicy`](./TestSuite-Decorator#instantiation-policy) property is not specified, or set to `InstantiationPolicy.SINGLE`.
 
 ## `@AfterClass` decorator
 
@@ -41,7 +41,7 @@ The `@AfterClass` decorator allows to invoke a **static** method after all the `
 ```javascript
 @TestSuite({
   description: "My test suite",
-  instantiationPolicy: InstantiationPolicy.SINGLE
+  instantiationPolicy: InstantiationPolicy.MULTIPLE
 })
 export class MyClassTest {
   
@@ -57,7 +57,7 @@ export class MyClassTest {
 }
 ```
 
-This decorator is ignored when the [`instantiationPolicy`](./TestSuite-Decorator#instantiation-policy) property is not specified, or set to `InstantiationPolicy.MULTIPLE`.
+This decorator is ignored when the [`instantiationPolicy`](./TestSuite-Decorator#instantiation-policy) property is not specified, or set to `InstantiationPolicy.SINGLE`.
 
 ## `@BeforeAll` decorator
 
@@ -81,7 +81,7 @@ export class MyClassTest {
 }
 ```
 
-This decorator is ignored when the [`instantiationPolicy`](./TestSuite-Decorator#instantiation-policy) property is set to `InstantiationPolicy.SINGLE`.
+This decorator is ignored when the [`instantiationPolicy`](./TestSuite-Decorator#instantiation-policy) property is set to `InstantiationPolicy.MULTIPLE`.
 
 ## `@AfterAll` decorator
 
@@ -105,7 +105,7 @@ export class MyClassTest {
 }
 ```
 
-This decorator is ignored when the [`instantiationPolicy`](./TestSuite-Decorator#instantiation-policy) property is set to `InstantiationPolicy.SINGLE`.
+This decorator is ignored when the [`instantiationPolicy`](./TestSuite-Decorator#instantiation-policy) property is set to `InstantiationPolicy.MULTIPLE`.
 
 ## `@Before` decorator
 
