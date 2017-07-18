@@ -25,3 +25,5 @@ Welcome to the jec-juta wiki!
 * [Test Classes Instantiation Policy](./Test-Classes-Instantiation-Policy)
 * Scenario Testing With JUTA
 * Working With Test Groups
+
+## JUTA Tips
