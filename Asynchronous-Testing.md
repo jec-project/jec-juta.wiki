@@ -7,7 +7,7 @@ You can easily test asynchronous code by using the `@Async` decorator, associate
   description: "My asynchronous test case description"
 })
 public myTestMethod(@Async done:Function):void {
-  db.findUser(10, (result:User)=> {
+  db.findUser(10, (user:User)=> {
     expect(user.name).to.equal("DOE");
     done();
   });
