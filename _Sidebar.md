@@ -1,5 +1,5 @@
 **JUTA**
-* [Home](./wiki)
+* [Home](./)
 
 **JEC Project**
 * [Project Home](https://github.com/pechemann/JEC)
