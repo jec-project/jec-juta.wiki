@@ -34,7 +34,7 @@ JUTA allows you optionally specify timeout in milliseconds to cause a test metho
   timeout: 6000
 })
 public myTestMethod(@Async done:Function):void {
-  db.findUser(10, (result:User)=> {
+  db.findUser(10, (user:User)=> {
     expect(user.name).to.equal("DOE");
     done();
   });
